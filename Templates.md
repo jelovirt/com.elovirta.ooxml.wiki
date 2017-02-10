@@ -4,18 +4,18 @@ The template file needs to be either a DOCX or DOCM file where the styles must f
 
 ## Body Text
 
-All body content in the document will use the _Body Text_ style. Default body indent is read from this style and used when calculating indents for other styles.
+All body content in the document will use the _Body Text_ style. Default body indent is read from this style and used when calculating indents for other styles. Style ID must be `BodyText`.
 
 ## Table Normal
 
-Tables without a border will use the _Table Normal_ style. 
+Tables without a border will use the _Table Normal_ style. Style ID must be `TableNormal`.
 
 ## Table Grid
 
-Tables with a border will use the _Table Grid_ style. 
+Tables with a border will use the _Table Grid_ style. Style ID must be `TableGrid`.
 
 ## Caption
 
-Table and figure titles are output using the _Caption_ style.
+Table and figure titles are output using the _Caption_ style. Style ID must be `Caption`.
 
 
