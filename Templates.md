@@ -1,0 +1,21 @@
+The DITA to Word plug-in comes with a default Word template that is used as a basis for the DOCX output. This is configured using `dotx.file` property and a custom template can be used by overriding the default template path.
+
+The template file needs to be either a DOCX or DOCM file where the styles must follow the following conventions.
+
+## Body Text
+
+All body content in the document will use the _Body Text_ style. Default body indent is read from this style and used when calculating indents for other styles.
+
+## Table Normal
+
+Tables without a border will use the _Table Normal_ style. 
+
+## Table Grid
+
+Tables with a border will use the _Table Grid_ style. 
+
+## Caption
+
+Table and figure titles are output using the _Caption_ style.
+
+
