@@ -12,4 +12,4 @@ The OOXML file format that Word consumes is not a pre-rendered file format like 
 
 The plug-in has been developed with DITA-OT 2.1 and newer.
 
-The the output has been tested with Microsoft® Word for Mac 2011.
+The the output has been tested with Microsoft® Word for Mac 2011 and 2017.
