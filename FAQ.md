@@ -10,6 +10,6 @@ The OOXML file format that Word consumes is not a pre-rendered file format like 
 
 # Compatibility
 
-The plug-in has been developed with DITA-OT 2.1 and newer.
+The plug-in has been developed with the latest stable version of DITA-OT. The plug-in _may_ work with older versions of DITA-OT, but there is no official support for it.
 
 The the output has been tested with Microsoft® Word for Mac 2011 and 2017.
