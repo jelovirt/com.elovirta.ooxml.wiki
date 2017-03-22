@@ -8,7 +8,7 @@ All body content in the document will use the _Body Text_ style. Default body in
 
 ## List Paragraph
 
-Content in list items will use the _List Paragraph_ style. Style ID must be `List Paaragraph`.
+Content in list items will use the _List Paragraph_ style. Style ID must be `List Paragraph`.
 
 ## Table Normal
 
