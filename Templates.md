@@ -1,6 +1,6 @@
 The DITA to Word plug-in comes with a default Word template that is used as a basis for the DOCX output. This is configured using `dotx.file` property and a custom template can be used by overriding the default template path.
 
-The template file needs to be either a DOCX or DOCM file where the styles must follow the following conventions.
+The template file needs to be either a DOCX or DOTX or DOCM file where the styles must follow the following conventions.
 
 ## Body Text
 
